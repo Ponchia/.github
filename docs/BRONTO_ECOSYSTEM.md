@@ -27,11 +27,10 @@ capabilities; one artifact need not translate into every renderer.
 
 ## Separate applications
 
-[Bronto Pulse](https://github.com/Ponchia/bronto-pulse) tracks source-aware
-software and website discovery, distribution and usage. Its README identifies
-it as a public source preview. Collected analytics, credentials and deployments
-remain private by default. Public source is not a hosted-service or production
-readiness promise, and Pulse is not a dependency of the visual libraries.
+[Riscontro](https://github.com/Ponchia/riscontro) compares releases across
+GitHub, npm and websites through a local CLI, dashboard and read-only MCP
+server. This public beta keeps collected analytics and credentials private
+by default. It runs independently of the visual libraries.
 
 ## Integrate and contribute
 

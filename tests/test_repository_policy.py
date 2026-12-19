@@ -171,7 +171,7 @@ class PolicyTests(unittest.TestCase):
     def test_schema(self):
         self.assertEqual(self.policy["owner"], "Ponchia")
         self.assertEqual(len(self.policy["repositories"]), 10)
-        self.assertIn("bronto-pulse", self.policy["repositories"])
+        self.assertIn("riscontro", self.policy["repositories"])
         self.assertIn("bronto-visual-models", self.policy["repositories"])
 
     def test_baseline_compliant(self):
