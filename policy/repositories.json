@@ -101,7 +101,7 @@
         "Review dependency changes"
       ]
     },
-    "bronto-pulse": {
+    "riscontro": {
       "profile": "project",
       "requiredChecks": [
         "verify",
